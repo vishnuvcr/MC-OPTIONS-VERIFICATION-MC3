@@ -448,3 +448,5 @@
 {"mode": "mark", "repository_revision": "121f917d94db3c97a4aeca8d47a9f4422939fc4f", "run_id": "519810c2bfb44d063f15", "status": "DONE", "timestamp_utc": "2026-12-29T11:57:47.389605Z"}
 {"mode": "scan", "repository_revision": "ba61cb8bbb1df18789a7a51cfcc1ca824eaea280", "run_id": "b7dba6b1c104e10f1eea", "status": "STARTED", "timestamp_utc": "2026-12-29T12:03:05.065826Z"}
 {"mode": "scan", "repository_revision": "ba61cb8bbb1df18789a7a51cfcc1ca824eaea280", "run_id": "b7dba6b1c104e10f1eea", "status": "DONE", "timestamp_utc": "2026-12-29T12:03:09.641971Z"}
+{"mode": "mark", "repository_revision": "0cee282750e160896cce5bb04d107137ae5855be", "run_id": "c0cd5115b7a80085e15a", "status": "STARTED", "timestamp_utc": "2026-12-29T17:45:29.165410Z"}
+{"mode": "mark", "repository_revision": "0cee282750e160896cce5bb04d107137ae5855be", "run_id": "c0cd5115b7a80085e15a", "status": "DONE", "timestamp_utc": "2026-12-29T17:45:29.165570Z"}
